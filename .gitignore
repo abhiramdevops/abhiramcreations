@@ -8,6 +8,13 @@ node_modules/
 .env.development.local
 .env.test.local
 .env.production.local
+env.development
+env.production
+*.env
+**/env.development
+**/env.production
+**/STRIPE_SECRET_KEY.env
+backend/STRIPE_SECRET_KEY.env
 
 # Database files
 *.sqlite
